@@ -1,0 +1,94 @@
+{
+  "notifications": [
+    {
+      "id": 1,
+      "type": "Placement",
+      "message": "Congratulations! Your placement interview is scheduled for June 5th.",
+      "timestamp": "2026-05-29T14:30:00Z"
+    },
+    {
+      "id": 2,
+      "type": "Result",
+      "message": "Your campus drive test result is now available.",
+      "timestamp": "2026-05-30T09:00:00Z"
+    },
+    {
+      "id": 3,
+      "type": "Event",
+      "message": "Campus career fair registration closes tomorrow.",
+      "timestamp": "2026-05-28T16:45:00Z"
+    },
+    {
+      "id": 4,
+      "type": "Placement",
+      "message": "A new job posting has been added for software engineer roles.",
+      "timestamp": "2026-05-27T11:15:00Z"
+    },
+    {
+      "id": 5,
+      "type": "Result",
+      "message": "Your interview score summary has been uploaded.",
+      "timestamp": "2026-05-30T12:40:00Z"
+    },
+    {
+      "id": 6,
+      "type": "Event",
+      "message": "The networking event starts at 5 PM in the main auditorium.",
+      "timestamp": "2026-05-30T08:00:00Z"
+    },
+    {
+      "id": 7,
+      "type": "Placement",
+      "message": "A senior recruiter has invited you for a phone screening.",
+      "timestamp": "2026-05-30T11:20:00Z"
+    },
+    {
+      "id": 8,
+      "type": "Result",
+      "message": "Your aptitude test result has been reviewed.",
+      "timestamp": "2026-05-29T10:05:00Z"
+    },
+    {
+      "id": 9,
+      "type": "Event",
+      "message": "Submit your campus workshop registration by Friday.",
+      "timestamp": "2026-05-29T18:30:00Z"
+    },
+    {
+      "id": 10,
+      "type": "Placement",
+      "message": "The placement team has updated your application status.",
+      "timestamp": "2026-05-30T07:55:00Z"
+    },
+    {
+      "id": 11,
+      "type": "Result",
+      "message": "Final evaluation results will be released next Monday.",
+      "timestamp": "2026-05-28T13:10:00Z"
+    },
+    {
+      "id": 12,
+      "type": "Event",
+      "message": "A webinar on resume building starts tonight.",
+      "timestamp": "2026-05-30T13:00:00Z"
+    },
+    {
+      "id": 13,
+      "type": "Placement",
+      "message": "Please complete your placement profile before June 1st.",
+      "timestamp": "2026-05-29T21:00:00Z"
+    },
+    {
+      "id": 14,
+      "type": "Result",
+      "message": "Your mock interview feedback report is ready.",
+      "timestamp": "2026-05-27T09:25:00Z"
+    },
+    {
+      "id": 15,
+      "type": "Event",
+      "message": "A campus visiting company presentation begins at noon.",
+      "timestamp": "2026-05-30T10:30:00Z"
+    }
+  ]
+}

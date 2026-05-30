@@ -1,0 +1,52 @@
+.notification-card {
+  background: white;
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  border-radius: 18px;
+  padding: 18px;
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.06);
+  min-height: 136px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.notification-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.notification-type {
+  font-weight: 700;
+  padding: 7px 13px;
+  border-radius: 999px;
+  font-size: 0.82rem;
+}
+
+.notification-time {
+  color: #6b7280;
+  font-size: 0.88rem;
+}
+
+.notification-message {
+  margin: 0;
+  color: #111827;
+  line-height: 1.65;
+}
+
+.badge-placement {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.badge-result {
+  background: #d1fae5;
+  color: #047857;
+}
+
+.badge-event {
+  background: #fee2e2;
+  color: #b91c1c;
+}
