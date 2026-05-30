@@ -96,3 +96,13 @@ Each log uses a consistent timestamped format.
 
 - The application uses a local static JSON file as the API endpoint for a no-backend beginner-friendly demo.
 - The service layer simulates pagination and filtering to satisfy stage 2 requirements.
+
+
+<img width="1919" height="859" alt="image" src="https://github.com/user-attachments/assets/f6b11156-1027-449b-8a90-2d54fc8142b8" />
+
+
+
+<img width="1919" height="865" alt="Screenshot 2026-05-30 125609" src="https://github.com/user-attachments/assets/ecae83f5-2a52-4aef-8d7c-70473df831ea" />
+
+<img width="1919" height="867" alt="Screenshot 2026-05-30 125554" src="https://github.com/user-attachments/assets/9e4c8554-4ff0-4e1b-9a02-622d7baf642d" />
+
